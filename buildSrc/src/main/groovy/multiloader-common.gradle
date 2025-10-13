@@ -107,6 +107,7 @@ processResources {
             'issue_tracker_url'            : issue_tracker_url,
             'source_url'                   : source_url,
             'obsidianweave_version'        : obsidianweave_version,
+            'obsidianweave_version_range'  : obsidianweave_version_range
     ]
 
     var jsonExpandProps = expandProps.collectEntries {
